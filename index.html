@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gula Tacna - Donde el antojo manda. Hamburguesas, sándwiches, salchipapas, desayunos, almuerzos y cócteles. Delivery en Tacna.">
+  <title>Gula Tacna | Donde el antojo manda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body { font-family: 'Segoe UI', system-ui, sans-serif; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/id/292/2000/1200') center/cover no-repeat; }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+  <!-- Navbar -->
+  <nav class="bg-black sticky top-0 z-50 border-b border-orange-500">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center text-2xl">🍔</div>
+        <h1 class="text-3xl font-bold tracking-tighter">GULA</h1>
+      </div>
+      <div class="hidden md:flex gap-8 text-lg">
+        <a href="#menu" class="hover:text-orange-400">Menú</a>
+        <a href="#ubicacion" class="hover:text-orange-400">Ubicación</a>
+        <a href="#promos" class="hover:text-orange-400">Promos</a>
+        <a href="#contacto" class="hover:text-orange-400">Contacto</a>
+      </div>
+      <a href="https://wa.me/51952997722" target="_blank" 
+         class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-full font-semibold flex items-center gap-2">
+        <i class="fab fa-whatsapp"></i> Pedir ahora
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero h-screen flex items-center">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="text-6xl md:text-7xl font-black tracking-tighter mb-4">DONDE EL ANTOJO MANDA</h2>
+      <p class="text-2xl md:text-3xl mb-8">Hamburguesas jugosas • Sándwiches épicos • Salchipapas brutales • Cócteles y más</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#menu" class="bg-white text-black px-10 py-4 rounded-full text-xl font-bold hover:scale-105 transition">Ver menú completo</a>
+        <a href="https://wa.me/51952997722" target="_blank" class="bg-transparent border-2 border-white px-10 py-4 rounded-full text-xl font-bold hover:bg-white hover:text-black transition">Pedir por WhatsApp</a>
+      </div>
+      <p class="mt-10 text-sm">📍 Calle 28 de Julio 545, Recta de Piamonte / Carsa, Tacna</p>
+    </div>
+  </section>
+
+  <!-- Sobre nosotros -->
+  <section class="py-16 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-8">🍔 Gula Tacna</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-xl leading-relaxed">Nacimos con un solo objetivo: darte el mejor antojo de Tacna. Preparación al momento, ingredientes frescos y porciones que te dejan con una sonrisa. Hamburguesas, mega sándwiches, salchipapas, desayunos, almuerzos y cócteles irresistibles.</p>
+          <p class="mt-6 text-orange-400 text-2xl font-semibold">"El antojo manda... y en Gula lo cumplimos."</p>
+        </div>
+        <div class="bg-zinc-800 p-8 rounded-3xl">
+          <ul class="space-y-4 text-lg">
+            <li>✅ Preparación fresca al instante</li>
+            <li>✅ Delivery rápido</li>
+            <li>✅ Ambiente comodo y pet-friendly</li>
+            <li>✅ Promociones semanales</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menú -->
+  <section id="menu" class="py-16 bg-black">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Nuestra Carta</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Hamburguesas -->
+        <div class="bg-zinc-900 rounded-3xl p-8">
+          <h3 class="text-2xl font-bold mb-6 flex items-center gap-3"><span class="text-4xl">🍔</span> Hamburguesas</h3>
+          <ul class="space-y-6">
+            <li class="flex justify-between"><span>Nitro Burger Clásica</span><span class="text-orange-400">S/ 18.90</span></li>
+            <li class="flex justify-between"><span>Cheese Bacon Supreme</span><span class="text-orange-400">S/ 22.90</span></li>
+            <li class="flex justify-between"><span>Doble Carne Monster</span><span class="text-orange-400">S/ 26.90</span></li>
+          </ul>
+        </div>
+        <!-- Sándwiches y Salchipapas -->
+        <div class="bg-zinc-900 rounded-3xl p-8">
+          <h3 class="text-2xl font-bold mb-6 flex items-center gap-3"><span class="text-4xl">🥪</span> Sándwiches & Salchipapas</h3>
+          <ul class="space-y-6">
+            <li class="flex justify-between"><span>Mega Sándwich Gula</span><span class="text-orange-400">S/ 19.90</span></li>
+            <li class="flex justify-between"><span>Salchipapa Clásica</span><span class="text-orange-400">S/ 14.90</span></li>
+            <li class="flex justify-between"><span>Salchipapa Especial</span><span class="text-orange-400">S/ 18.90</span></li>
+          </ul>
+        </div>
+        <!-- Desayunos y Bebidas -->
+        <div class="bg-zinc-900 rounded-3xl p-8">
+          <h3 class="text-2xl font-bold mb-6 flex items-center gap-3"><span class="text-4xl">☕</span> Desayunos & Cócteles</h3>
+          <ul class="space-y-6">
+            <li class="flex justify-between"><span>Desayuno Completo Gula</span><span class="text-orange-400">S/ 12.90</span></li>
+            <li class="flex justify-between"><span>Mojito / Pisco Sour</span><span class="text-orange-400">S/ 11.00</span></li>
+            <li class="flex justify-between"><span>Cócteles Especiales</span><span class="text-orange-400">Desde S/ 13.00</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="text-center text-sm mt-10 text-gray-400">*Precios referenciales. La carta completa y precios actualizados los encuentras en el local o por WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- Promos -->
+  <section id="promos" class="py-16 bg-orange-600 text-black">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6">🔥 Promociones semanales</h2>
+      <p class="text-2xl">Semana de promos • Delivery gratis desde S/30 en zonas seleccionadas • Combos imperdibles</p>
+    </div>
+  </section>
+
+  <!-- Ubicación -->
+  <section id="ubicacion" class="py-16 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-8">📍 ¿Dónde estamos?</h2>
+      <div class="bg-white text-black p-4 rounded-3xl">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3792.5!2d-70.25!3d-18.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDAwJzAwLjAiUyA3MMKwMTUnMDAuMCJX!5e0!3m2!1ses!2spe!4v1740000000000" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <p class="text-center mt-6 text-xl">Calle 28 de Julio 545, Recta de Piamonte / Carsa, Tacna</p>
+      <p class="text-center">🕒 Horario: 9:00 am - 2:00 pm y 6:00 pm - 10:00 pm</p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 bg-black">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-8">¡Contáctanos!</h2>
+      <a href="https://wa.me/51952997722" target="_blank" class="inline-flex items-center gap-4 bg-green-500 text-black text-3xl px-12 py-6 rounded-3xl font-bold hover:scale-105 transition">
+        <i class="fab fa-whatsapp text-4xl"></i>
+        +51 952 997 722
+      </a>
+      <p class="mt-8 text-xl">Instagram: <a href="https://www.instagram.com/gula_tacna" class="text-orange-400">@gula_tacna</a></p>
+    </div>
+  </section>
+
+  <footer class="bg-black py-8 text-center text-sm border-t border-orange-500">
+    © 2026 Gula Tacna - Todos los derechos reservados | Hecha con ❤️ para los amantes del antojo
+  </footer>
+</body>
+</html>
